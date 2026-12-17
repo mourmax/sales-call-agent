@@ -1,0 +1,8 @@
+.venv/
+appels/
+build/
+dist/
+__pycache__/
+*.spec
+.pytest_cache/
+install_log.txt

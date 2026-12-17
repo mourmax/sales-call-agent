@@ -1,0 +1,12 @@
+# Application (démarrage rapide : rien de lourd importé à l'ouverture)
+PySide6>=6.7
+sounddevice>=0.4.7
+soxr>=0.3.7
+numpy
+anthropic>=2.20
+# Transcription en direct (GPU NVIDIA via CTranslate2)
+faster-whisper>=1.1
+nvidia-cublas-cu12
+nvidia-cudnn-cu12==9.*
+# Après l'appel : WhisperX + pyannote (installe torch ; install.ps1 le remplace par la version CUDA 12.8)
+whisperx
